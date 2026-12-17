@@ -1,0 +1,5 @@
+import './UserStories/VisitLogin.cy'
+import './UserStories/AddDeleteEmployee.cy'
+import './UserStories/AddDeleteJobTitle.cy'
+import './UserStories/EditMyInfo.cy'
+import './UserStories/Logout.cy'
